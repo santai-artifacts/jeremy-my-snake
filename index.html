@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snake Game</title>
+    <title>Caterpillar Game</title>
     <style>
         * {
             margin: 0;
@@ -166,7 +166,7 @@
 </head>
 <body>
     <div class="container">
-        <h1>🐍 Snake Game</h1>
+        <h1>🐛 Caterpillar Game</h1>
 
         <div class="game-info">
             <div class="score-item">
@@ -280,7 +280,7 @@
                 ctx.stroke();
             }
 
-            // Draw snake
+            // Draw snake (caterpillar)
             snake.forEach((segment, index) => {
                 if (index === 0) {
                     // Head
@@ -304,8 +304,8 @@
             ctx.shadowColor = 'transparent';
 
             // Draw food
-            ctx.fillStyle = '#FF6B6B';
-            ctx.shadowColor = 'rgba(255, 107, 107, 0.8)';
+            ctx.fillStyle = '#FF69B4';
+            ctx.shadowColor = 'rgba(255, 105, 180, 0.8)';
             ctx.shadowBlur = 10;
             ctx.beginPath();
             ctx.arc(
